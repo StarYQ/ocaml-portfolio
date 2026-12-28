@@ -168,16 +168,27 @@ let portfolio_projects =
 
 let work_experiences =
   [ { id = "001"
-    ; company = "COREWEAVE"
-    ; logo_file = Some "coreweave_logo.jpg"
-    ; role = "Software Engineering Intern"
-    ; team = "Cloud Platform IAM"
+    ; company = "White Swan Predicts"
+    ; logo_file = Some "white_swan_predicts_logo.jpeg"
+    ; role = "Quantitative Trader"
+    ; team = ""
     ; location = "New York, NY"
     ; period = "JUN 2026 — AUG 2026"
     ; status = "COMPLETED"
     ; bullets = [ "Implemented ephemeral per-user workload identity for CoreWeave’s Slurm on Kubernetes (SUNK)"]
     }
-  ; { id = "002"
+  ;
+    { id = "002"
+    ; company = "COREWEAVE"
+    ; logo_file = Some "coreweave_logo.jpg"
+    ; role = "Software Engineering Intern"
+    ; team = "Cloud Platform IAM"
+    ; location = "New York, NY"
+    ; period = "DEC 2026 — PRESENT"
+    ; status = "ACTIVE"
+    ; bullets = [ "Providing liquidity on prediction markets"]
+    }
+  ; { id = "003"
     ; company = "GLAXOSMITHKLINE"
     ; logo_file = Some "gsk-logo.png"
     ; role = "Compute Platform Engineering Intern"
@@ -190,7 +201,7 @@ let work_experiences =
         ; "Built proof-of-concept orchestration improvements for an AI/ML agentic system, reducing context consumption while improving performance."
         ]
     }
-  ; { id = "003"
+  ; { id = "004"
     ; company = "STONY BROOK VIP PROGRAM"
     ; logo_file = Some "sbu-logo.png"
     ; role = "Student Software Developer"
@@ -204,7 +215,7 @@ let work_experiences =
         ; "Developed features for Regio Vinco, an educational geography game."
         ]
     }
-  ; { id = "004"
+  ; { id = "005"
     ; company = "STONY BROOK UNIVERSITY"
     ; logo_file = Some "sbu-logo.png"
     ; role = "Teaching Assistant"
@@ -218,7 +229,7 @@ let work_experiences =
         ; "Revised course materials, graded assignments and exams, and helped keep course operations running smoothly."
         ]
     }
-  ; { id = "005"
+  ; { id = "006"
     ; company = "PENGUINLEARN"
     ; logo_file = Some "penguinlearn-logo.png"
     ; role = "Full Stack Developer"
@@ -232,7 +243,7 @@ let work_experiences =
         ; "Added Jest and Playwright test coverage and set up CI/CD for dependable deployments."
         ]
     }
-  ; { id = "006"
+  ; { id = "007"
     ; company = "ABCMATH"
     ; logo_file = Some "abcmath-logo.jpeg"
     ; role = "Teaching Assistant"
