@@ -122,7 +122,7 @@ let component ?(theme = Bonsai.Value.return Theme.Light) () =
                 [ Vdom.Node.p
                     ~attrs:[ Ui.body_text ]
                     [ Vdom.Node.text
-                        "Software engineer based in NYC. Currently working as a full-time Quantitative Trader at White Swan Predicts."
+                        "Software engineer based in NYC. Currently working as a full time Quantitative Trader at White Swan Predicts."
                     ]
                 (* ; Vdom.Node.p
                     ~attrs:[ Ui.body_text ]

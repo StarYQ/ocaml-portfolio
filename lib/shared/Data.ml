@@ -9,7 +9,7 @@ let portfolio_projects =
     ; slug = "prediction-market-bot"
     ; title = "PREDICTION MARKET MAKER BOT"
     ; subtitle = "Automated trading system for prediction markets"
-    ; year = "DEC 2025 — PRESENT"
+    ; year = "DEC 2025 — DEC 2026"
     ; summary = "Designed and deployed a market-making system for prediction markets, actively trading on Polymarket."
     ; overview =
         [ "Designed and deployed a market-making system for prediction markets, actively trading on Polymarket."
@@ -21,11 +21,11 @@ let portfolio_projects =
     ; stats =
         (if Site_config.show_market_making_project_stats
          then
-           [ stat "TOTAL PROFIT" "$285,000+"
-           ; stat "RETURN ON CAPITAL" "8,000%+"
-           ; stat "CONTRACTS TRADED" "50M+"
-           ; stat "NOTIONAL VOLUME" "$23M+"
-           ; stat "TOTAL TRADES" "700K+"
+           [ stat "TOTAL PROFIT" "$700,000+"
+           ; stat "RETURN ON CAPITAL" "15,600%+"
+           ; stat "CONTRACTS TRADED" "190M+"
+           ; stat "NOTIONAL VOLUME" "$97M+"
+           ; stat "TOTAL TRADES" "3.1M+"
            ]
          else [])
     ; github_url = None
@@ -185,7 +185,7 @@ let work_experiences =
     ; team = "Cloud Platform IAM"
     ; location = "New York, NY"
     ; period = "JUN 2026 — AUG 2026"
-    ; status = "ACTIVE"
+    ; status = "COMPLETED"
     ; bullets = [ "Implemented ephemeral per-user workload identity for CoreWeave’s Slurm on Kubernetes (SUNK)"]
     }
   ; { id = "003"
