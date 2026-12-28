@@ -173,9 +173,9 @@ let work_experiences =
     ; role = "Quantitative Trader"
     ; team = ""
     ; location = "New York, NY"
-    ; period = "JUN 2026 — AUG 2026"
-    ; status = "COMPLETED"
-    ; bullets = [ "Implemented ephemeral per-user workload identity for CoreWeave’s Slurm on Kubernetes (SUNK)"]
+    ; period = "DEC 2026 — PRESENT"
+    ; status = "ACTIVE"
+    ; bullets = [ "Providing liquidity on prediction markets"]
     }
   ;
     { id = "002"
@@ -184,9 +184,9 @@ let work_experiences =
     ; role = "Software Engineering Intern"
     ; team = "Cloud Platform IAM"
     ; location = "New York, NY"
-    ; period = "DEC 2026 — PRESENT"
+    ; period = "JUN 2026 — AUG 2026"
     ; status = "ACTIVE"
-    ; bullets = [ "Providing liquidity on prediction markets"]
+    ; bullets = [ "Implemented ephemeral per-user workload identity for CoreWeave’s Slurm on Kubernetes (SUNK)"]
     }
   ; { id = "003"
     ; company = "GLAXOSMITHKLINE"
