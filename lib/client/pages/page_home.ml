@@ -121,7 +121,7 @@ let footer () =
         ~attrs:[ Ui.footer_inner ]
         [ Vdom.Node.p
             ~attrs:[ Ui.muted_text ]
-            [ Vdom.Node.text "BRONX, NY" ]
+            [ Vdom.Node.text "NEW YORK, NY" ]
         ; Vdom.Node.div
             ~attrs:[ Ui.footer_links ]
             [ Vdom.Node.a
@@ -179,7 +179,7 @@ let component ?(theme = Bonsai.Value.return Theme.Light) () =
                 [ Vdom.Node.p
                     ~attrs:[ Styles.description ]
                     [ Vdom.Node.text
-                        "CS @ Stony Brook University. Passionate about HPC infrastructure, security and IAM, distributed systems, and agentic AI. Prev SWE intern @ GSK, SWE intern @ CoreWeave."
+                        "Current Quant Trader. Passionate about HPC infrastructure, security and IAM, distributed systems, and agentic AI. Prev SWE intern @ GSK, SWE intern @ CoreWeave."
                     ]
                 ; Vdom.Node.div
                     ~attrs:[ Ui.button_row ]

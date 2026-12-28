@@ -29,7 +29,7 @@ let portfolio_projects =
            ]
          else [])
     ; github_url = None
-    ; demo_url = Some "https://lbtrading.com/stats/polymarket-us"
+    ; demo_url = Some "https://lbtrading.com/stats/polymarket_us"
     ; current = true
     ; featured = true
     }
@@ -175,7 +175,7 @@ let work_experiences =
     ; location = "New York, NY"
     ; period = "DEC 2026 — PRESENT"
     ; status = "ACTIVE"
-    ; bullets = [ "Providing liquidity on prediction markets"]
+    ; bullets = [ "Providing liquidity"]
     }
   ;
     { id = "002"
